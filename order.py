@@ -1,2 +1,2 @@
-def total(price, quantity):
+def total(price: int, quantity: int) -> int:
     return price * quantity

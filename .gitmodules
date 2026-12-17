@@ -1,0 +1,3 @@
+[submodule "guide"]
+	path = guide
+	url = https://github.com/pod99/git-block-1.git
